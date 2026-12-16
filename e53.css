@@ -1,0 +1,23 @@
+.tabla-estilo {
+  width: 50%;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.tabla-estilo th {
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 10px 12px;
+  text-align: left;
+  border: 1px solid #cbd5e1;
+}
+
+.tabla-estilo td {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+}
+
+.tabla-estilo tr {
+  background-color: #f8fafc;
+}
